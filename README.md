@@ -94,7 +94,7 @@ mkdir -p ~/.hermes/skills/decide && cp -Rn skills/* ~/.hermes/skills/decide/
 ## Does it help?
 
 > [!IMPORTANT]
-> Nobody knows yet. The [test plan](docs/TESTING.md) is written, but it has not been run.
+> Nobody knows yet. In two [small trials](docs/TRIAL.md), a large model got every case right with only the project files, so those cases can't show if the skills add anything. The [test](docs/TESTING.md) is on hold until it is harder.
 
 It compares an agent that has only your files with one that also has the skills. The results will be added here, good or bad. If the files do just as well alone, the skills aren't worth installing.
 

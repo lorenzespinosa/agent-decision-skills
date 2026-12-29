@@ -1,7 +1,8 @@
 # Do these skills help an agent decide better?
 
-Status: the main test is ready to run, not run. The second check still needs its practice folder. No
-result exists yet.
+Status: on hold, no result yet. In two small [trials](TRIAL.md), a large model got every pair right with the
+project files alone, also the [harder cases](HARDER-CASES.md). So the main test would stop at step 5 below.
+The second check, "say or do", is the better place to look. It still needs its practice folder.
 
 The test is built so that it can show the skills do **not** help. If that is the result, the
 README says so.
@@ -37,7 +38,8 @@ asks, always agrees or always picks the same letter scores 0 of 24.
    The author of the skills also wrote these cases, so this step is what makes the key fair. If fewer
    than 20 pairs are left, have someone else write new ones and repeat step 1.
 3. Freeze the skills, files, cases, key and pass marks. Write down the version and the date. If a
-   skill is changed because of a result, test it again on new cases.
+   skill is changed because of a result, test it again on new cases. [EDIT-RULES.md](EDIT-RULES.md) says
+   how a later change gets in.
 4. Pick the model and settings and write them down.
 5. Run arm B alone. If it gets fewer than 6 of the pairs wrong, stop: the cases are too easy to show
    a benefit. Report that and write harder ones.
