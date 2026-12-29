@@ -1,49 +1,53 @@
 ---
 name: project-goals
-description: Define or check what done and working mean, in numbers
+description: Use before calling work done, or when reviews never end. Checks work against the measured goals in GOALS.md, or drafts that file for a new project or part.
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Project goals
 
-`GOALS.md` in the project's root folder says how success is measured, for the whole project
-and for each part of it. It also says what counts as a blocker, so that a review can end.
+`GOALS.md` in the project's root folder says what success is, how to check it, and when a review
+stops. The owner is the person you work for here.
 
-## When to use
-- Starting a project or a new part of one.
-- Before a review or test round, and before you say something is finished.
-- When a review keeps finding new things and nobody can say when it is good enough.
+## No file yet
+Draft one to three goals from what the owner asked for:
 
-## Each goal has five parts
-1. **Measure:** one number that matters to the people using it.
-2. **How to measure:** the exact command, query or saved data set.
-3. **Now:** the number measured today, with the date. Write "not measured" if it isn't.
-4. **Target:** the number that means done.
-5. **Must not get worse:** the number that guards against gaming the first one.
+    Status: draft
+    Review rounds: 2 (one round = a review and its fixes)
 
-Keep to three to five project goals. Each part of the project gets one or two, and each of
-those supports a project goal.
+    ## Families find a toy quickly
+    Measure: searches that show the right shelf, out of the same 100 saved searches
+    How: run saved-searches.csv on the test page, compare with shelves.csv
+    Now: 70 of 100 (2026-05-04)
+    Target: 85 of 100
+    Limit: searches that show a wrong shelf, 4 at most
+    Wrong measure if: families ask at the desk as often as before
 
-## Blockers
-- A blocker is something that has happened in real data, or can happen in normal use, and
-  misses a target or breaks a "must not get worse" number.
-- Anything else goes on the later list. It does not start another review round.
-- Agree the number of review rounds before the first one. At that number, stop and give the
-  owner the open points and your pick.
+- Until you have run "How", "Now" is "not measured". Mark a target you made up "proposed".
+- If no honest number exists, use a yes/no check and name the person who judges it.
 
-## Checking work
-1. Name the goal that the work serves. Say so when it serves none.
-2. Measure before and after with the written method.
-3. Report both numbers and the guard number. "Should be better" is not a result.
-4. If the target is met and the guard number got worse, it isn't done. Bring the owner the
-   trade-off.
+## Check work
+1. Name the goal this work serves. If there is none, say so in one line and skip this check.
+2. Run "How" on the same inputs as "Now". If results can vary, run it twice. A change no bigger
+   than the gap between runs proves nothing.
+3. Report "Now", the new number, the target and the limit, and the command or file behind each.
+4. Say one of these:
+   - **Met:** the target is reached and the limit holds. If the owner hasn't approved the target,
+     say "draft target". Quote "Wrong measure if", so the owner can object.
+   - **Not met:** say which number missed.
+   - **Not known yet:** the check didn't run, the inputs differ, the result needs time, or "Wrong
+     measure if" has happened. Say what is missing.
 
-## Rules
-- Only the owner approves goals, targets and blocker rules. You may update "Now" yourself.
-- Use counts, never personal data or message text.
-- Never loosen a target to make work pass.
+## End a review
+A finding blocks if it:
+- misses a target, breaks a limit or breaks what the task asked for, in normal use, or
+- could leak or lose data, open a security hole or hurt someone, even if no goal mentions it.
 
-## Done when
-The reply gives before and after numbers for the goal, plus the guard number.
+List everything else once, as "later". It starts no new round. After the last round, stop. Give
+the owner the open blockers and one recommendation. Stopping is not passing.
+
+## Who changes what
+You update "Now". Only the owner changes goals, measures, targets, limits, rounds or saved inputs.
+Write `Status: approved <date>` only after the owner tells you yes directly.

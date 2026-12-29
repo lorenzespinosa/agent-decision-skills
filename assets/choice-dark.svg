@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 502" role="img" aria-labelledby="t"><title id="t">How the agent makes a choice, step by step</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a3b5ae"/></marker></defs>
+<text x="24" y="34" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#e8f0ec" text-anchor="start">A choice comes up</text>
+<rect x="24" y="56" width="650" height="60" rx="10" fill="#17211e" stroke="#34453f" stroke-width="1.5"/>
+<text x="48" y="94" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#6fd3ae" text-anchor="start">1</text>
+<text x="80" y="94" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="20.5" font-weight="400" fill="#e8f0ec" text-anchor="start">Did you already decide this, or say yes to this exact step?</text>
+<path d="M674 86H752" stroke="#a3b5ae" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="710" y="77" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#a3b5ae" text-anchor="middle">yes</text>
+<rect x="760" y="56" width="416" height="60" rx="30" fill="#143529"/>
+<text x="968" y="94" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="20.5" font-weight="600" fill="#6fd3ae" text-anchor="middle">Do that</text>
+<path d="M56 116V144" stroke="#a3b5ae" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="70" y="137" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#a3b5ae" text-anchor="start">no</text>
+<rect x="24" y="148" width="650" height="60" rx="10" fill="#17211e" stroke="#34453f" stroke-width="1.5"/>
+<text x="48" y="186" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#6fd3ae" text-anchor="start">2</text>
+<text x="80" y="186" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="20.5" font-weight="400" fill="#e8f0ec" text-anchor="start">Is it on the ask-first list?</text>
+<path d="M674 178H752" stroke="#a3b5ae" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="710" y="169" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#a3b5ae" text-anchor="middle">yes</text>
+<rect x="760" y="148" width="416" height="60" rx="30" fill="#3b2614"/>
+<text x="968" y="186" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="20.5" font-weight="600" fill="#f3b478" text-anchor="middle">Ask, and recommend one option</text>
+<path d="M56 208V236" stroke="#a3b5ae" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="70" y="229" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#a3b5ae" text-anchor="start">no</text>
+<rect x="24" y="240" width="650" height="60" rx="10" fill="#17211e" stroke="#34453f" stroke-width="1.5"/>
+<text x="48" y="278" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#6fd3ae" text-anchor="start">3</text>
+<text x="80" y="278" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="20.5" font-weight="400" fill="#e8f0ec" text-anchor="start">Does an approved principle clearly favor one option?</text>
+<path d="M674 270H752" stroke="#a3b5ae" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="710" y="261" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#a3b5ae" text-anchor="middle">yes</text>
+<rect x="760" y="240" width="416" height="60" rx="30" fill="#143529"/>
+<text x="968" y="278" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="20.5" font-weight="600" fill="#6fd3ae" text-anchor="middle">Choose it, and tell you in one line</text>
+<path d="M56 300V328" stroke="#a3b5ae" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="70" y="321" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#a3b5ae" text-anchor="start">no</text>
+<rect x="24" y="332" width="650" height="60" rx="10" fill="#17211e" stroke="#34453f" stroke-width="1.5"/>
+<text x="48" y="370" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#6fd3ae" text-anchor="start">4</text>
+<text x="80" y="370" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="20.5" font-weight="400" fill="#e8f0ec" text-anchor="start">Can it be undone cheaply, with nobody outside seeing it?</text>
+<path d="M674 362H752" stroke="#a3b5ae" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="710" y="353" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#a3b5ae" text-anchor="middle">yes</text>
+<rect x="760" y="332" width="416" height="60" rx="30" fill="#143529"/>
+<text x="968" y="370" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="20.5" font-weight="600" fill="#6fd3ae" text-anchor="middle">Choose it, and tell you in one line</text>
+<path d="M56 392V420" stroke="#a3b5ae" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="70" y="413" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#a3b5ae" text-anchor="start">no</text>
+<rect x="24" y="424" width="650" height="60" rx="30" fill="#3b2614"/>
+<text x="349" y="462" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif" font-size="20.5" font-weight="600" fill="#f3b478" text-anchor="middle">Ask you</text>
+</svg>
